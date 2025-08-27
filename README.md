@@ -6,7 +6,7 @@ This repository hosts a collection of interactive deep learning modules, deploye
 
 ### 1. Chatbot Module
 - **Description**: An interactive chatbot capable of understanding and responding to user input.
-- **Technology**: Utilizes the Hugging Face `facebook/blenderbot-400M-distill` model for conversational AI.
+- **Technology**: Powered by the Groq API (LLaMA 3.1 8B Instruct model).
 - **Features**:
   - Accepts text input from users.
   - Provides human-like conversational responses.
